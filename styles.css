@@ -1,0 +1,24 @@
+body{
+    font-family: sans-serif;
+    width: 80%;
+    margin: 50px;
+}
+
+h1, h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#h1home {
+    width: 300px;
+    margin: 0px auto;
+}
+
+.list-recipes li{
+    margin: 20px;
+    list-style: "> ";
+    font-weight: bold;
+}
+
+img{
+    box-shadow: 5px 10px 5px;
+}
